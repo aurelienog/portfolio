@@ -434,22 +434,6 @@
     scroll-behavior: smooth;
   }
 
-  .build-img::before {
-    content: "";
-    position: absolute;
-    height: 100%;
-    width: 100%;
-    bottom: -50%;
-    background-image: url('./assets/images/build.webp');
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: bottom center;
-    transform: rotate(-10deg);
-    pointer-events: none;
-    z-index: 0;
-  }
-
-
   .content {
     display: grid;
     grid: 50vmin / auto-flow 80vmin;
@@ -633,23 +617,6 @@ footer.mountain-img ul:first-of-type::before {
   footer.mountain-img ul:first-of-type::before {
     top: 0
   }
-
-  .build-img::before {
-    content: "";
-    position: absolute;
-    height: 55%;
-    width: 55%;
-    top: -20%;
-    right: -10%;
-    background-image: url('./assets/images/build.webp');
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: top right;
-    transform: rotate(-10deg);
-    pointer-events: none;
-    z-index: 0;
-  }
-
   
 .code-img::before {
   content: "";

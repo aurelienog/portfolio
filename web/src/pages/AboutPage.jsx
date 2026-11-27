@@ -13,13 +13,14 @@ import plant from '../assets/icons/plant.webp';
 import brain from '../assets/icons/brain.webp';
 import prod from '../assets/icons/prod.webp';
 import view from '../assets/icons/view.webp';
+import build from '../assets/images/build.webp';
 
 function AboutPage() {
   return (
       <main> 
       <h1>Sobre mí</h1>
       <section className="mb-20 mx-auto max-w-4xl lg:grid grid-cols-2 gap-12">
-        <figure className="mx-auto">
+        <figure className="mx-auto my-auto">
           <img src={me} alt="Desarrolladora trabajando frente al ordenador"/>
         </figure>
         <article className='space-y-6 pt-4'>
@@ -110,7 +111,7 @@ function AboutPage() {
         </ul>
       </section>
 
-      <section aria-labelledby="next" className=" mx-auto max-w-4xl relative build-img mt-60 mb-70 sm:mb-0 sm:mt-0">
+      <section aria-labelledby="next" className=" mx-auto max-w-4xl relative build-img mt-60 sm:mt-0">
         <h2 id="next">¿Qué sigue?</h2>
         <p className="max-w-[40ch]">Estoy buscando mi primera oportunidad profesional como <b className="highlight">Software Developer.</b></p>
         <p>Me interesan especialmente posiciones de backend y desarrollo de software en general.</p>
@@ -119,7 +120,8 @@ function AboutPage() {
           <li>🌍 Idiomas: Francés, Español, Inglés</li>
           <li>✉️ Linkedin: <a href="https://www.linkedin.com/in/aurelie-nogueira" aria-label={'LinkedIn'} className="underline underline-offset-2">aurelie-nogueira</a></li>
         </ul>
-        <p>Si crees que podría encajar en tu equipo,<Link to={{ pathname: '/', hash: "#contacto" }} className='mx-2 md:text-xl italic underline-offset-4 underline text-accent font-bold'>no dudes en escribirme !</Link></p>
+        <p className="sm:max-w-[33ch]">Si crees que podría encajar en tu equipo, <Link to={{ pathname: '/', hash: "#contacto" }} className='md:text-xl italic underline-offset-4 underline text-accent font-bold'>no dudes en escribirme !</Link></p>
+        <img src={build} alt="" className="sm:absolute w-[65%] sm:w-[45%] bottom-0 aspect-video place-self-end -rotate-8"/>
       </section>
       </main>
   )
